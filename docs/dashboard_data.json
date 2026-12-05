@@ -1,21 +1,20 @@
 {
-  "generated_at": "2026-12-04T22:19:34Z",
-  "snapshot_count": 102,
-  "latest_snapshot": "2026-12-04",
+  "generated_at": "2026-12-05T22:09:22Z",
+  "snapshot_count": 103,
+  "latest_snapshot": "2026-12-05",
   "summary": {
     "tonight_pct": null,
     "frisun_pct": null,
-    "frisun_label": "Fri Dec 4\u2013Sun Dec 6",
+    "frisun_label": "Fri Dec 11\u2013Sun Dec 13",
     "frisun_delta": null,
     "tenday_pct": null,
-    "tenday_label": "Dec 4\u2013Dec 13",
+    "tenday_label": "Dec 11\u2013Dec 20",
     "tenday_delta": null,
     "reservable_sites": 1,
     "campgrounds": 15
   },
   "series": {
     "dates": [
-      "2026-11-20",
       "2026-11-21",
       "2026-11-22",
       "2026-11-23",
@@ -59,7 +58,8 @@
       "2026-12-31",
       "2027-01-01",
       "2027-01-02",
-      "2027-01-03"
+      "2027-01-03",
+      "2027-01-04"
     ],
     "aggregate": [
       null,
@@ -971,11 +971,6 @@
   ],
   "weekends": [
     {
-      "label": "Fri Dec 4\u2013Sun Dec 6",
-      "occupancy_pct": null,
-      "sites_remaining": null
-    },
-    {
       "label": "Fri Dec 11\u2013Sun Dec 13",
       "occupancy_pct": null,
       "sites_remaining": null
@@ -997,6 +992,11 @@
     },
     {
       "label": "Fri Jan 8\u2013Sun Jan 10",
+      "occupancy_pct": null,
+      "sites_remaining": null
+    },
+    {
+      "label": "Fri Jan 15\u2013Sun Jan 17",
       "occupancy_pct": null,
       "sites_remaining": null
     }
