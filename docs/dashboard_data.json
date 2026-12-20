@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T19:00:33Z",
-  "snapshot_count": 116,
-  "latest_snapshot": "2026-12-19",
+  "generated_at": "2026-12-20T19:02:01Z",
+  "snapshot_count": 117,
+  "latest_snapshot": "2026-12-20",
   "summary": {
     "tonight_pct": null,
     "frisun_pct": null,
@@ -15,7 +15,6 @@
   },
   "series": {
     "dates": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
@@ -59,7 +58,8 @@
       "2027-01-15",
       "2027-01-16",
       "2027-01-17",
-      "2027-01-18"
+      "2027-01-18",
+      "2027-01-19"
     ],
     "aggregate": [
       null,
